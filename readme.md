@@ -120,6 +120,7 @@ and documents
 145. [Medium TTS](https://medium.com/@finchemailbox/how-to-turn-any-script-into-a-natural-voiceover-with-ttslark-c530b2665b53)
 146. [TTSLark on Dev.to: TTS captions that come from the render](https://dev.to/tim_builds/your-tts-captions-should-come-from-the-render-not-from-a-transcript-of-it-17lo)
 147. [TTSLark on The Hack Stack](https://thehackstack.com/s/ttslark/)
+148. [Prompts That Turn a Chatbot Draft Into a Script That Sounds Good Read Aloud (PromptZone)](https://www.promptzone.com/tim_voicenotes/prompts-that-turn-a-chatbot-draft-into-a-script-that-sounds-good-read-aloud-2mbc)
 [Free text to speech for commercial use (Blogger)](https://timbuilds.blogspot.com/2026/11/free-text-to-speech-for-commercial-use.html)
 [A faceless YouTube voiceover workflow with subtitles (Medium)](https://medium.com/@tim_builds/a-faceless-youtube-voiceover-workflow-subtitles-included-140bac8a04da)
 [TikTok, Reels and Shorts voiceovers with timed captions (Telegraph)](https://telegra.ph/TikTok-Reels-and-Shorts-Voiceovers-With-Captions-Timed-to-the-Voice-11-10)
@@ -151,6 +152,7 @@ and documents
 - [The partner sharing setting I didn't expect to like](https://www.tumblr.com/goldenvapormuse/833234925104791552/the-partner-sharing-setting-i-didnt-expect-to) (Tumblr)
 - [Spotting Changes in Irregular Periods With a Year View](https://telegra.ph/Spotting-Changes-in-Irregular-Periods-With-a-Year-View-11-14) (Telegraph)
 - [Keeping a Symptom Log You'll Actually Use](https://skitter-pipe-5fc.notion.site/Keeping-a-Symptom-Log-You-ll-Actually-Use-418e60315e0b8013a7deedae122b9602) (Notion)
+- [Prompts for Making Sense of Your Period Log With a Chatbot (and Where They Stop)](https://www.promptzone.com/mia_cyclenotes/prompts-for-making-sense-of-your-period-log-with-a-chatbot-and-where-they-stop-4f0l) (PromptZone)
 
 ## Listings
 
