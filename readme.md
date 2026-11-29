@@ -121,6 +121,7 @@ and documents
 146. [TTSLark on Dev.to: TTS captions that come from the render](https://dev.to/tim_builds/your-tts-captions-should-come-from-the-render-not-from-a-transcript-of-it-17lo)
 147. [TTSLark on The Hack Stack](https://thehackstack.com/s/ttslark/)
 148. [Prompts That Turn a Chatbot Draft Into a Script That Sounds Good Read Aloud (PromptZone)](https://www.promptzone.com/tim_voicenotes/prompts-that-turn-a-chatbot-draft-into-a-script-that-sounds-good-read-aloud-2mbc)
+149. [TTSLark on EveryAI](https://every-ai.com/tool/ttslark-uyp4fi5n/)
 [Free text to speech for commercial use (Blogger)](https://timbuilds.blogspot.com/2026/11/free-text-to-speech-for-commercial-use.html)
 [A faceless YouTube voiceover workflow with subtitles (Medium)](https://medium.com/@tim_builds/a-faceless-youtube-voiceover-workflow-subtitles-included-140bac8a04da)
 [TikTok, Reels and Shorts voiceovers with timed captions (Telegraph)](https://telegra.ph/TikTok-Reels-and-Shorts-Voiceovers-With-Captions-Timed-to-the-Voice-11-10)
@@ -180,6 +181,7 @@ and documents
 - [SiteLike](https://www.sitelike.org/similar/myprofessionalheadshot.com/)
 - [The Hack Stack](https://thehackstack.com/s/myprofessionalheadshot/)
 - [ChampSignal](https://champsignal.com/competitors/myprofessionalheadshot.com)
+- [My Professional Headshot on EveryAI](https://every-ai.com/tool/my-professional-headshot-ynnzl6up/)
 
 ## GTA6Player.wiki: published links
 
