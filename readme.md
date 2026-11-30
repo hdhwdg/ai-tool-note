@@ -227,6 +227,7 @@ and documents
 - [How a video tool can cut, caption and export MP4 clips in the browser without uploading the file](https://dev.to/owen_clips/how-a-video-tool-can-cut-caption-and-export-mp4-clips-in-the-browser-without-uploading-the-file-3m3p) (DEV)
 - [Turn one podcast episode into a week of shorts with a routine you can repeat](https://medium.com/@tim_builds/turn-one-podcast-episode-into-a-week-of-shorts-with-a-routine-you-can-repeat-fa873655d894) (Medium)
 - [YouTube Shorts from Long Videos, a Checklist](https://protective-mass-669.notion.site/YouTube-Shorts-from-Long-Videos-a-Checklist-Duplicate-This-Page-4287cd11aeb980d1b63dca7f341fd650) (Notion)
+- [How to Turn a Long Gaming Stream into Vertical Highlight Clips](https://sites.google.com/view/stream-clip-notes) (Google Sites)
 
 ### Directory listings
 - [Sites like Browser Clipper on SiteLike](https://www.sitelike.org/similar/browserclipper.com/)
