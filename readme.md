@@ -230,6 +230,7 @@ and documents
 - [How to Turn a Long Gaming Stream into Vertical Highlight Clips](https://sites.google.com/view/stream-clip-notes) (Google Sites)
 - [Browser Clipper guide](https://tim-builds.gitbook.io/tim-builds-docs/browser-clipper) (GitBook)
 - [Browser Clipper: a guide to turning long videos into captioned shorts](https://issuu.com/timbuilds/docs/browser_clipper_a_guide_to_turning_long_videos_in) (Issuu)
+- [Prompts for Finding Clip-Worthy Moments in a Transcript, and Where a Dedicated Clipping Tool Fits](https://www.promptzone.com/owen_clips/prompts-for-finding-clip-worthy-moments-in-a-transcript-and-where-a-dedicated-clipping-tool-fits-6k0) (PromptZone)
 
 ### Directory listings
 - [Sites like Browser Clipper on SiteLike](https://www.sitelike.org/similar/browserclipper.com/)
