@@ -217,3 +217,15 @@ and documents
 - [IELTS Writing Checker competitors and alternatives on ChampSignal](https://champsignal.com/competitors/ieltswritingchecker.uk)
 - [IELTS Writing Checker on WebCatalog](https://webcatalog.io/en/apps/ielts-writing-checker)
 - [IELTS Writing Checker on The Hack Stack](https://thehackstack.com/s/ieltswritingchecker/)
+
+## Browser Clipper: published links
+
+### Articles
+- [How to pick moments from a long recording that work as standalone shorts](https://telegra.ph/How-to-pick-moments-from-a-long-recording-that-work-as-standalone-shorts-11-30) (Telegraph)
+- [How to start clipping when you have never edited a video](https://shortclipworkflownotes.blogspot.com/2026/11/how-to-start-clipping-when-you-have.html) (Blogger)
+- [Five caption styles for short clips and when each one fits](https://www.tumblr.com/goldenvapormuse/834691680257048576) (Tumblr)
+
+### Directory listings
+- [Sites like Browser Clipper on SiteLike](https://www.sitelike.org/similar/browserclipper.com/)
+- [Browser Clipper competitors and alternatives on ChampSignal](https://champsignal.com/competitors/browserclipper.com)
+
