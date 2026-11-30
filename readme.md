@@ -229,6 +229,7 @@ and documents
 - [YouTube Shorts from Long Videos, a Checklist](https://protective-mass-669.notion.site/YouTube-Shorts-from-Long-Videos-a-Checklist-Duplicate-This-Page-4287cd11aeb980d1b63dca7f341fd650) (Notion)
 - [How to Turn a Long Gaming Stream into Vertical Highlight Clips](https://sites.google.com/view/stream-clip-notes) (Google Sites)
 - [Browser Clipper guide](https://tim-builds.gitbook.io/tim-builds-docs/browser-clipper) (GitBook)
+- [Browser Clipper: a guide to turning long videos into captioned shorts](https://issuu.com/timbuilds/docs/browser_clipper_a_guide_to_turning_long_videos_in) (Issuu)
 
 ### Directory listings
 - [Sites like Browser Clipper on SiteLike](https://www.sitelike.org/similar/browserclipper.com/)
