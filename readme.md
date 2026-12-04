@@ -252,4 +252,5 @@ and documents
 ### Directory listings
 - [Humanizador competitors](https://champsignal.com/competitors/humanizador.app) (ChampSignal)
 - [Sites like Humanizador](https://www.sitelike.org/similar/humanizador.app/) (SiteLike)
+- [Humanizador on The Hack Stack](https://thehackstack.com/s/humanizador/) (The Hack Stack)
 
