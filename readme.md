@@ -237,3 +237,19 @@ and documents
 - [Browser Clipper competitors and alternatives on ChampSignal](https://champsignal.com/competitors/browserclipper.com)
 - [Browser Clipper on The Hack Stack](https://thehackstack.com/s/browserclipper/)
 
+## Humanizador: published links
+
+### Articles
+- [Cómo revisar un borrador de IA frase por frase](https://telegra.ph/Cómo-revisar-un-borrador-de-IA-frase-por-frase-12-04) (Telegraph)
+- [Reescribe un borrador de IA sin perder cifras, nombres ni plazos](https://medium.com/@tim_builds/reescribe-un-borrador-de-ia-sin-perder-cifras-nombres-ni-plazos-b029286dea0d) (Medium)
+- [Cinco paráfrasis cortas](https://www.tumblr.com/goldenvapormuse/835111109485854720) (Tumblr)
+- [Paráfrasis mecánica y constructiva con ejemplos en español](https://notasderedaccionmv.blogspot.com/2026/12/parafrasis-mecanica-y-constructiva-con.html) (Blogger)
+- [Lista de revisión para un correo formal o un informe](https://tartan-gruyere-a90.notion.site/Lista-de-revisi-n-para-un-correo-formal-o-un-informe-42c35bfdf04d804cbc35f9c9afb42089) (Notion)
+- [Taller de reescritura](https://sites.google.com/view/tallerdereescritura) (Google Sites)
+- [Cuándo usar Humanizar, Parafrasear, Simplificar y Formal](https://tim-builds.gitbook.io/tim-builds-docs/humanizador-guia) (GitBook)
+- [De borrador de IA a texto propio (guía PDF)](https://issuu.com/timbuilds/docs/humanizador_gu_a_para_pasar_de_un_borrador_de_ia_) (Issuu)
+
+### Directory listings
+- [Humanizador competitors](https://champsignal.com/competitors/humanizador.app) (ChampSignal)
+- [Sites like Humanizador](https://www.sitelike.org/similar/humanizador.app/) (SiteLike)
+
