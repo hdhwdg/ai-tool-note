@@ -249,6 +249,7 @@ and documents
 - [Cuándo usar Humanizar, Parafrasear, Simplificar y Formal](https://tim-builds.gitbook.io/tim-builds-docs/humanizador-guia) (GitBook)
 - [De borrador de IA a texto propio (guía PDF)](https://issuu.com/timbuilds/docs/humanizador_gu_a_para_pasar_de_un_borrador_de_ia_) (Issuu)
 - [Building a diff view for a Spanish rewriting editor](https://dev.to/mateov/building-a-diff-view-for-a-spanish-rewriting-editor-14a) (dev.to)
+- [Prompts for paraphrasing Spanish without changing names or numbers](https://www.promptzone.com/mateov/prompts-for-paraphrasing-spanish-without-changing-names-or-numbers-148f) (PromptZone)
 
 ### Directory listings
 - [Humanizador competitors](https://champsignal.com/competitors/humanizador.app) (ChampSignal)
