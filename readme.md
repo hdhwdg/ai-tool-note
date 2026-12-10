@@ -256,3 +256,20 @@ and documents
 - [Sites like Humanizador](https://www.sitelike.org/similar/humanizador.app/) (SiteLike)
 - [Humanizador on The Hack Stack](https://thehackstack.com/s/humanizador/) (The Hack Stack)
 
+## Restaurant Photography: published links
+
+### Articles
+- [A phone photo checklist for the dish at the pass](https://telegra.ph/A-phone-photo-checklist-for-the-dish-at-the-pass-12-10) (Telegraph)
+- [Redo your small restaurant menu one serving at a time](https://medium.com/@tim_builds/redo-your-small-restaurant-menu-one-serving-at-a-time-af309c5a163f) (Medium)
+- [Four looks for the same sandwich](https://www.tumblr.com/goldenvapormuse/835642129756864512/four-looks-for-the-same-sandwich) (Tumblr)
+- [How to frame and crop a dish photo for delivery apps](https://menuphotonotes.blogspot.com/2026/12/how-to-frame-and-crop-dish-photo-for.html) (Blogger)
+- [A window, a white card and a lamp for your next food shoot](https://proud-consonant-eee.notion.site/A-window-a-white-card-and-a-lamp-for-your-next-food-shoot-432ec5991b43801385fdf1202cef8210) (Notion)
+- [Dish Photo Guide: bread crust, pastry folds and cake layers](https://sites.google.com/view/dish-photo-guide) (Google Sites)
+- [Edit and export a dish photo](https://tim-builds.gitbook.io/tim-builds-docs/edit-and-export-a-dish-photo) (GitBook)
+- [Build a consistent menu photo set with your phone (PDF guide)](https://issuu.com/restaurantphotography/docs/build_a_consistent_menu_photo_set_with_your_phone) (Issuu)
+- [Designing a dish photo editor around one input and one output](https://dev.to/clarad/designing-a-dish-photo-editor-around-one-input-and-one-output-131l) (dev.to)
+
+### Directory listings
+- [Sites like restaurantphotography.net](https://www.sitelike.org/similar/restaurantphotography.net/) (SiteLike)
+- [Restaurant Photography competitors](https://champsignal.com/competitors/restaurantphotography.net) (ChampSignal)
+
