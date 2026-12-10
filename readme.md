@@ -272,4 +272,5 @@ and documents
 ### Directory listings
 - [Sites like restaurantphotography.net](https://www.sitelike.org/similar/restaurantphotography.net/) (SiteLike)
 - [Restaurant Photography competitors](https://champsignal.com/competitors/restaurantphotography.net) (ChampSignal)
+- [Restaurant Photography on PeerPush](https://peerpush.com/p/restaurant-photography) (PeerPush)
 
