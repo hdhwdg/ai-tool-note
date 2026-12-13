@@ -268,9 +268,11 @@ and documents
 - [Edit and export a dish photo](https://tim-builds.gitbook.io/tim-builds-docs/edit-and-export-a-dish-photo) (GitBook)
 - [Build a consistent menu photo set with your phone (PDF guide)](https://issuu.com/restaurantphotography/docs/build_a_consistent_menu_photo_set_with_your_phone) (Issuu)
 - [Designing a dish photo editor around one input and one output](https://dev.to/clarad/designing-a-dish-photo-editor-around-one-input-and-one-output-131l) (dev.to)
+- [Prompts for editing a photo of the food you serve](https://www.promptzone.com/clarad/prompts-for-editing-a-photo-of-the-food-you-serve-2973) (PromptZone)
 
 ### Directory listings
 - [Sites like restaurantphotography.net](https://www.sitelike.org/similar/restaurantphotography.net/) (SiteLike)
 - [Restaurant Photography competitors](https://champsignal.com/competitors/restaurantphotography.net) (ChampSignal)
 - [Restaurant Photography on PeerPush](https://peerpush.com/p/restaurant-photography) (PeerPush)
+- [Restaurant Photography on SaaSHub](https://www.saashub.com/restaurant-photography) (SaaSHub)
 
