@@ -276,3 +276,21 @@ and documents
 - [Restaurant Photography on PeerPush](https://peerpush.com/p/restaurant-photography) (PeerPush)
 - [Restaurant Photography on SaaSHub](https://www.saashub.com/restaurant-photography) (SaaSHub)
 
+## Free AI: published links
+
+### Articles
+- [How to review your own essay before you hand it in](https://telegra.ph/How-to-review-your-own-essay-before-you-hand-it-in-12-13) (Telegraph)
+- [How to ask an AI chat for a hint you can actually use](https://medium.com/@tim_builds/how-to-ask-an-ai-chat-for-a-hint-you-can-actually-use-0647c3a880f4) (Medium)
+- [Five things to listen for in a poem draft](https://www.tumblr.com/goldenvapormuse/835862716409430016/five-things-to-listen-for-in-a-poem-draft) (Tumblr)
+- [How to check an outfit before you walk out the door](https://outfitchecknotes.blogspot.com/2026/12/how-to-check-outfit-before-you-walk-out.html) (Blogger)
+- [A sketchbook checklist for your next mug drawing](https://factual-tangelo-94d.notion.site/A-sketchbook-checklist-for-your-next-mug-drawing-435056de18ff8003b8ddde041fa93076) (Notion)
+- [Art Review Notes: see your finished artwork through a viewer's eyes](https://sites.google.com/view/artreviewnotes) (Google Sites)
+- [How to start a Free AI chat and return to your work](https://tim-builds.gitbook.io/tim-builds-docs/how-to-start-a-free-ai-chat-and-return-to-your-work) (GitBook)
+- [Designing a chat around a picture and the next question](https://dev.to/ninaf/designing-a-chat-around-a-picture-and-the-next-question-5a9f) (dev.to)
+
+### Directory listings
+- [Free AI competitors](https://champsignal.com/competitors/free-ai.cc) (ChampSignal)
+- [Free AI on The Hack Stack](https://thehackstack.com/s/free-ai/) (The Hack Stack)
+- [Free AI on PeerPush](https://peerpush.com/p/free-ai) (PeerPush)
+- [Free AI on Uneed](https://uneed.best/tool/free-ai) (Uneed)
+
