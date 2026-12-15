@@ -287,10 +287,12 @@ and documents
 - [Art Review Notes: see your finished artwork through a viewer's eyes](https://sites.google.com/view/artreviewnotes) (Google Sites)
 - [How to start a Free AI chat and return to your work](https://tim-builds.gitbook.io/tim-builds-docs/how-to-start-a-free-ai-chat-and-return-to-your-work) (GitBook)
 - [Designing a chat around a picture and the next question](https://dev.to/ninaf/designing-a-chat-around-a-picture-and-the-next-question-5a9f) (dev.to)
+- [How to ask for an AI critique that gives you one thing to practice](https://www.promptzone.com/ninaf/how-to-ask-for-an-ai-critique-that-gives-you-one-thing-to-practice-ole) (PromptZone)
 
 ### Directory listings
 - [Free AI competitors](https://champsignal.com/competitors/free-ai.cc) (ChampSignal)
 - [Free AI on The Hack Stack](https://thehackstack.com/s/free-ai/) (The Hack Stack)
 - [Free AI on PeerPush](https://peerpush.com/p/free-ai) (PeerPush)
 - [Free AI on Uneed](https://uneed.best/tool/free-ai) (Uneed)
+- [Free AI on SaaSHub](https://www.saashub.com/free-ai) (SaaSHub)
 
