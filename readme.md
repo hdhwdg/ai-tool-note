@@ -295,4 +295,5 @@ and documents
 - [Free AI on PeerPush](https://peerpush.com/p/free-ai) (PeerPush)
 - [Free AI on Uneed](https://uneed.best/tool/free-ai) (Uneed)
 - [Free AI on SaaSHub](https://www.saashub.com/free-ai) (SaaSHub)
+- [Free AI on PromoteProject](https://www.promoteproject.com/startup/208058/free-ai) (PromoteProject)
 
