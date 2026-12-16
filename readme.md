@@ -309,10 +309,13 @@ and documents
 - [Create a pet portrait and download the sizes you need](https://tim-builds.gitbook.io/tim-builds-docs/create-a-pet-portrait-and-download-the-sizes-you-need) (GitBook)
 - [Designing crops for one portrait, a frame and a lock screen](https://dev.to/juliam2026/designing-crops-for-one-portrait-a-frame-and-a-lock-screen-3p3f) (dev.to)
 - [How to print and frame a pet portrait at home](https://issuu.com/petportraitapp/docs/how_to_print_and_frame_a_pet_portrait_at_home) (Issuu)
+- [How to describe your pet to an image AI for a charcoal portrait](https://www.promptzone.com/juliam/how-to-describe-your-pet-to-an-image-ai-for-a-charcoal-portrait-544e) (PromptZone)
 
 ### Directory listings
 - [Pet Portrait competitors](https://champsignal.com/competitors/pet-portrait.app) (ChampSignal)
 - [Pet Portrait on The Hack Stack](https://thehackstack.com/s/pet-portrait/) (The Hack Stack)
 - [Pet Portrait on PeerPush](https://peerpush.com/p/pet-portrait) (PeerPush)
 - [Pet Portrait on PromoteProject](https://www.promoteproject.com/startup/208199/pet-portrait) (PromoteProject)
+- [Sites like Pet Portrait](https://www.sitelike.org/similar/pet-portrait.app/) (SiteLike)
+- [Pet Portrait on SaaSHub](https://www.saashub.com/pet-portrait) (SaaSHub)
 
