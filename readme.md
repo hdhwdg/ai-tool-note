@@ -297,3 +297,22 @@ and documents
 - [Free AI on SaaSHub](https://www.saashub.com/free-ai) (SaaSHub)
 - [Free AI on PromoteProject](https://www.promoteproject.com/startup/208058/free-ai) (PromoteProject)
 
+## Pet Portrait: published links
+
+### Articles
+- [How to photograph your pet at eye level with a phone](https://telegra.ph/How-to-photograph-your-pet-at-eye-level-with-a-phone-12-16) (Telegraph)
+- [Which portrait style will suit your pet and your room?](https://medium.com/@tim_builds/which-portrait-style-will-suit-your-pet-and-your-room-f3071768c28d) (Medium)
+- [How to give the household cat a title and a place on the mantel](https://petportraitnotes.blogspot.com/2026/12/how-to-give-household-cat-title-and.html) (Blogger)
+- [How to make a quiet memorial print from a favorite pet photo](https://sites.google.com/view/pet-keepsake-notes) (Google Sites)
+- [A checklist for taking a pet photo from phone to frame](https://factual-tangelo-94d.notion.site/A-checklist-for-taking-a-pet-photo-from-phone-to-frame-438056de18ff80009b7ec319b2b90045) (Notion)
+- [Five small print ideas for a pet with a crooked ear](https://www.tumblr.com/goldenvapormuse/836190517604876288/five-small-print-ideas-for-a-pet-with-a-crooked) (Tumblr)
+- [Create a pet portrait and download the sizes you need](https://tim-builds.gitbook.io/tim-builds-docs/create-a-pet-portrait-and-download-the-sizes-you-need) (GitBook)
+- [Designing crops for one portrait, a frame and a lock screen](https://dev.to/juliam2026/designing-crops-for-one-portrait-a-frame-and-a-lock-screen-3p3f) (dev.to)
+- [How to print and frame a pet portrait at home](https://issuu.com/petportraitapp/docs/how_to_print_and_frame_a_pet_portrait_at_home) (Issuu)
+
+### Directory listings
+- [Pet Portrait competitors](https://champsignal.com/competitors/pet-portrait.app) (ChampSignal)
+- [Pet Portrait on The Hack Stack](https://thehackstack.com/s/pet-portrait/) (The Hack Stack)
+- [Pet Portrait on PeerPush](https://peerpush.com/p/pet-portrait) (PeerPush)
+- [Pet Portrait on PromoteProject](https://www.promoteproject.com/startup/208199/pet-portrait) (PromoteProject)
+
