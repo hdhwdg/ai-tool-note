@@ -330,6 +330,7 @@ and documents
 - [Record a script and save the MP3, SRT and VTT files](https://tim-builds.gitbook.io/tim-builds-docs/record-a-script-and-save-the-mp3-srt-and-vtt-files) (GitBook)
 - [How to narrate and caption a short video](https://issuu.com/aivoiceoverapp/docs/how_to_narrate_and_caption_a_short_video) (Issuu)
 - [How to fit narration to a cut without moving the next shot](https://medium.com/@tim_builds/how-to-fit-narration-to-a-cut-without-moving-the-next-shot-8ce6f157b973) (Medium)
+- [Convert plain SRT captions to WebVTT with JavaScript](https://dev.to/laurak2026/convert-plain-srt-captions-to-webvtt-with-javascript-1o2) (DEV Community)
 
 ### Directory listings
 - [AI Voiceover on Tools AI Online](https://www.tools-ai.online/tool/ai-voiceover) (Tools AI Online)
