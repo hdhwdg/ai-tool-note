@@ -338,4 +338,5 @@ and documents
 - [AI Voiceover on PeerPush](https://peerpush.com/p/ai-voiceover) (PeerPush)
 - [AI Voiceover on Promote Project](https://www.promoteproject.com/startup/209152/ai-voiceover) (Promote Project)
 - [AI Voiceover on SiteLike](https://www.sitelike.org/similar/ai-voiceover.net/) (SiteLike)
+- [AI Voiceover competitors and alternatives](https://champsignal.com/competitors/ai-voiceover.net) (ChampSignal)
 
