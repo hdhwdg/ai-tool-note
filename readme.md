@@ -319,3 +319,19 @@ and documents
 - [Sites like Pet Portrait](https://www.sitelike.org/similar/pet-portrait.app/) (SiteLike)
 - [Pet Portrait on SaaSHub](https://www.saashub.com/pet-portrait) (SaaSHub)
 
+## AI Voiceover: published links
+
+### Articles
+- [How to get a script ready for an AI voice to read](https://telegra.ph/How-to-get-a-script-ready-for-an-AI-voice-to-read-01-01) (Telegraph)
+- [A fill-in checklist for your first voice over script](https://factual-tangelo-94d.notion.site/A-fill-in-checklist-for-your-first-voice-over-script-448056de18ff80ef877be1d2d65e6864) (Notion)
+- [Five small checks before you record a 30-second script](https://www.tumblr.com/goldenvapormuse/837564666682146816/five-small-checks-before-you-record-a-30-second) (Tumblr)
+- [Write your shop's first product video one shot at a time](https://scriptnotesforsmallvideos.blogspot.com/2026/12/write-your-shops-first-product-video.html) (Blogger)
+- [How to edit a chapter by listening to it with the page closed](https://sites.google.com/view/editingbyear) (Google Sites)
+- [Record a script and save the MP3, SRT and VTT files](https://tim-builds.gitbook.io/tim-builds-docs/record-a-script-and-save-the-mp3-srt-and-vtt-files) (GitBook)
+- [How to narrate and caption a short video](https://issuu.com/aivoiceoverapp/docs/how_to_narrate_and_caption_a_short_video) (Issuu)
+
+### Directory listings
+- [AI Voiceover on Tools AI Online](https://www.tools-ai.online/tool/ai-voiceover) (Tools AI Online)
+- [AI Voiceover on The Hack Stack](https://thehackstack.com/s/ai-voiceover/) (The Hack Stack)
+- [AI Voiceover on PeerPush](https://peerpush.com/p/ai-voiceover) (PeerPush)
+
